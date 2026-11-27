@@ -1,0 +1,2 @@
+BST(arr);
+    inorder(root);
